@@ -25,13 +25,13 @@ Simple Example:
 
 `});` close the class... :)
 
-`pocget.ajax({
-        "url" : "http://mytest.com/feed.xml",
-        "method" : "GET",
-        "params" : "",
-        "item" : 10,
-        "input" : ["title:myTitle"],
-        "target" : ["POST",window.location.href,""]
-    });`
+_pocget.ajax({_
+        _"url" : "http://mytest.com/feed.xml",_
+        _"method" : "GET",_
+        _"params" : "",_
+        _"item" : 10,_
+        _"input" : ["title:myTitle"],_
+        _"target" : ["POST",window.location.href,""]_
+_});_
 
 Thanks for your attention! **;)**
