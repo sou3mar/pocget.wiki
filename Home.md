@@ -25,15 +25,13 @@ Simple Example:
 
 `});` close the class... :)
 
-`
-    pocget.ajax({
+`pocget.ajax({
         "url" : "http://mytest.com/feed.xml",
         "method" : "GET",
         "params" : "",
         "item" : 10,
         "input" : ["title:myTitle"],
         "target" : ["POST",window.location.href,""]
-    });
-`
+    });`
 
-Thanks for your attention! ;)
+Thanks for your attention! **;)**
