@@ -17,8 +17,23 @@ Simple Example:
 
  `"params" : "",` if the request method is "POST", Write them! Example: "param1=foo&param2=blob"
 
+`"item" : 1,` choose the xml item (that's the XML BLOCK number) [> 0]
 
-        "item" : 1, // Number of post (> 0)
-        "input" : ["{data}:{param}"], // Pattern: [{INPUT}:{PARAMETER}],...
-        "target" : ["{METHOD}",window.location.href,"{MORE_PARAMETERS}"] // Target Location and Request Method!
-    });`
+`"input" : ["{data}:{param}"],` make the input clear! > Pattern: [{INPUT}:{PARAMETER}],...
+
+`"target" : ["{METHOD}",window.location.href,"{MORE_PARAMETERS}"]` set the second target and send the parsed data...
+
+`});` close the class... :)
+
+`
+    pocget.ajax({
+        "url" : "http://mytest.com/feed.xml",
+        "method" : "GET",
+        "params" : "",
+        "item" : 10,
+        "input" : ["title:myTitle"],
+        "target" : ["POST",window.location.href,""]
+    });
+`
+
+Thanks for your attention! ;)
